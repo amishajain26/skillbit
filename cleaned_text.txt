@@ -1,0 +1,287 @@
+Total lines of text: 285
+--- ALL CLEANED TEXT ---
+1: SkillBit — Cybersecurity Training &amp; CTF Platform
+2: -->
+3: -->
+4: tags inside React components.
+5: ─ Lighthouse target: 95+ (run: npx lighthouse
+6: --view)
+7: ═══════════════════════════════════════════════════════════════ -->
+8: element
+9: src/layouts/Topbar.tsx      —
+10: element
+11: src/pages/                  — each page is a
+12: section
+13: ACCESSIBILITY CHECKLIST (implement in React components):
+14: ✓ Heading hierarchy: one
+15: per page, H2→H3 no skipping
+16: ✓ ARIA labels on all icon-only buttons
+17: ✓ Focus-visible styles on interactive elements
+18: ✓ Keyboard navigation (Tab, Enter, Escape, Arrow keys)
+19: ✓ alt="" on decorative images; descriptive alt on content images
+20: ✓ role="status" on live-updating score/notification areas
+21: ✓ prefers-reduced-motion: wrap Framer Motion with useReducedMotion()
+22: SECURITY REMINDERS (implement in service layer):
+23: ✓ Sanitize all markdown rendered via react-markdown (DOMPurify)
+24: ✓ rel="noopener noreferrer" on all target="_blank" links
+25: ✓ autocomplete="off" on sensitive inputs (answers, passwords)
+26: ✓ CSRF tokens on state-changing API requests
+27: ════════════════════════════════════════════════════════════════
+28: -->
+29: Main
+30: Dashboard
+31: Getting Started
+32: Challenge Range
+33: Skills Library
+34: Cloud Labs
+35: Scoreboard
+36: My Groups
+37: All Groups
+38: Test Group 1778231581129
+39: Test Group 1778566337242
+40: Test Group 1779195968589
+41: TESTCASE1
+42: Physics
+43: Test Group 1778517802032
+44: Test Group 1779160377360
+45: Test Group 1779261277633
+46: Test Group 1779277667276
+47: Test Group 1778517546176
+48: Test Group 1778518156724
+49: Test Group 1778566591573
+50: Test Group 1778576228794
+51: Test Group 2 1779196202820
+52: Test Group 1779269913074
+53: Test Group 1779270646530
+54: Test Group 2 1778219606244
+55: Test Group 1778231884078
+56: Test Group 1778566937789
+57: Test Group 1778567226043
+58: Test Group 1779196202820
+59: Test Group 1779100627349
+60: Test Group 1779100927008
+61: Test Group 1779160804411
+62: Test Group 1779270130819
+63: Test Group 1779278262678
+64: Test Group 1778219606244
+65: Test Group 1778498097741
+66: Test Group 1778567007703
+67: Test Group 1778567398131
+68: Test Group 1778576414784
+69: Test Group 1778576754015
+70: Test Group 1779261476359
+71: Test Group 1778232237256
+72: Test Group 1778518502646
+73: Test Group 1779196727243
+74: Test Group 1779100805475
+75: Test Group 1779161776841
+76: Test Group 1779196966737
+77: Test Group 1779162500942
+78: Test Group 1779253539166
+79: Test Group 1779270383493
+80: Test Group 1778219956751
+81: Test Group 1778232905967
+82: Test Group 1778498831041
+83: Test Group 1778518831528
+84: Test Group 1778567082502
+85: Test Group 1779261966279
+86: Test Group 1779336544876
+87: Test Group 1779337171099
+88: Test Group 2 1778219956751
+89: Test Group 1778499039336
+90: Test Group 1778576628298
+91: Test Group 1779101583732
+92: Test Group 1779162055459
+93: Test Group 2 1779196966737
+94: Test Group 1779270820767
+95: Test Group 1778221650562
+96: Test Group 1778500651522
+97: Test Group 1778519059129
+98: Test Group 1778567134197
+99: Test Group 1779101672485
+100: Test Group 1779254603481
+101: Test Group 1779262193016
+102: Test Group 1779336902837
+103: Test Group 1779373350932
+104: Test Group 1778233161593
+105: Test Group 1778499192819
+106: Test Group 1779271095144
+107: Test Group 1778558028629
+108: Test Group 1779101853736
+109: Test Group 1779162368904
+110: Test Group 2 1779199203821
+111: Test Group 1779254765639
+112: new group 123456
+113: Test Group 1779199203821
+114: Test Group 1779272804584
+115: Test Group 1779373695907
+116: Test Group 1779167636137
+117: Test Group 1779255052244
+118: Test Group 1779338082389
+119: Test Group 1778221812609
+120: Test Group 1778239057171
+121: Test Group 1778239275789
+122: Test Group 1778558531562
+123: Test Group 1779103160699
+124: Test Group 1779262636867
+125: Test Group 1778577907307
+126: Test Group 1779102980804
+127: Test Group 1779168159872
+128: Test Group 1779273231484
+129: Test Group 1779373876812
+130: Test Group 1778221927187
+131: Test Group 1778222332241
+132: Test Group 1778500593873
+133: Test Group 1778559060774
+134: Test Group 1778577901887
+135: Test Group 1779168352070
+136: Test Group 2 1779199523917
+137: Test Group 2 1779200144568
+138: Test Group 1779200562897
+139: Test Group 1779255211925
+140: Test Group 1779338849938
+141: Test Group 1778240008726
+142: Test Group 1779103424254
+143: Test Group 1779199523917
+144: Test Group 2 1779199882246
+145: Test Group 1779199882246
+146: Test Group 1779273753415
+147: Test Group 1779274405409
+148: Test Group 1779422770029
+149: new group 1
+150: Test Group 1778222069452
+151: Test Group 1778239718336
+152: Test Group 1778561019254
+153: Test Group 1778577959406
+154: Test Group 1778578158132
+155: Test Group 1778578461223
+156: Test Group 1779100575692
+157: Test Group 1779169086588
+158: Test Group 1779266887303
+159: Test Group 1779338918848
+160: Test Group 1779339038984
+161: Test Group 1779422161403
+162: Test Group 1779422995118
+163: new group 1234567890
+164: Test Group 1778568541752
+165: Test Group 1779255431300
+166: Test Group 1779274053008
+167: Test Group 1779169269306
+168: Test Group 1778223937573
+169: Test Group 1778561070851
+170: Test Group 1779200144568
+171: Test Group 1779200773886
+172: Test Group 1779340071275
+173: Test Group 1779422402073
+174: group 1234
+175: Test Group 1778508171678
+176: Test Group 1778578803645
+177: Test Group 1779267329534
+178: Test Group 1779103626985
+179: Test Group 1779169402313
+180: Test Group 1778579331572
+181: Test Group 1779255681925
+182: Test Group 1779274879003
+183: Test Group 1779422555394
+184: Test Group 1778224097670
+185: Test Group 1779103754023
+186: Test Group 1778298738704
+187: test group 123456789
+188: Test Group 1778568832183
+189: Test Group 1779341373868
+190: Test Group 1778224912609
+191: Test Group 1778508451924
+192: Test Group 1778562225248
+193: Test Group 1778579420665
+194: Test Group 1779267597736
+195: Test Group 1779275243777
+196: Test Group 1779423641516
+197: Test Group 1778299227169
+198: Test Group 1778300211144
+199: Test Group 1779257112041
+200: Test Group 1779267876570
+201: Test Group 1778224271088
+202: Test Group 1778299731611
+203: Test Group 1778299899736
+204: Test Group 1778509345320
+205: Test Group 1778564117218
+206: Test Group 1779268177320
+207: Test Group 1779268380599
+208: Test Group 1779275422990
+209: web hacking
+210: Chemistry
+211: amazon prime
+212: amazon music
+213: google map
+214: Test Group 1778580682554
+215: Test Group 1779342250349
+216: new group test
+217: Test Group 1778509601879
+218: Test Group 2 1779104748783
+219: Test Group 1779257339833
+220: Test Group 1778224690194
+221: Test Group 1778509968234
+222: Test Group 1779104748783
+223: Test Group 1778564672113
+224: Test Group 1778580773547
+225: Test Group 1779249215673
+226: Test Group 1779275631926
+227: Test Group 1778301587257
+228: Test Group 1778516760595
+229: Test Group 1779276057774
+230: Test Group 1779342596776
+231: Test Group 1778301325495
+232: Test Group 1778515697766
+233: Test Group 1778565380123
+234: Test Group 1778570041200
+235: Test Group 1778571143904
+236: Test Group 1778581078388
+237: Test Group 1779258127279
+238: Test Group 1779268909139
+239: test group 10
+240: Test Group 1778565095127
+241: Test Group 2 1779105373441
+242: Test Group 1778515774093
+243: Test Group 1778581536868
+244: Test Group 1779249592170
+245: Test Group 1779258384403
+246: Test Group 1779276700135
+247: Test Group 1778302898774
+248: Test Group 1778516430981
+249: Test Group 1778565273005
+250: Test Group 1779105373441
+251: Test Group 1778565745422
+252: Test Group 1778231357338
+253: Test Group 1778516076667
+254: Test Group 1779195775427
+255: Test Group 1778516835020
+256: Test Group 1778581672762
+257: Test Group 2 1779196727243
+258: Test Group 1779277356820
+259: Test Group 1778304380942
+260: Test Group 1779160261545
+261: Test Group 1778567761719
+262: Test Group 1778575708422
+263: testing group 4
+264: Content Manager
+265: Account
+266: Profile
+267: Settings
+268: Logout
+269: Toggle Menu
+270: Group
+271: Report issue
+272: Report issue
+273: Search
+274: professor1
+275: Content Management
+276: Test Group 1779423641516
+277: Challenges
+278: Topics
+279: Modules
+280: Assigned Modules
+281: Learning modules assigned to this group.
+282: No modules assigned yet.
+283: Create New Module
+284: Assign existing module
+285: 0
